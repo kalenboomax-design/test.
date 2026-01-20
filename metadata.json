@@ -1,0 +1,7 @@
+{
+  "name": "Pattaya Tech Fix",
+  "description": "ระบบแจ้งซ่อมวิทยาลัยเทคนิคพัทยา",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
